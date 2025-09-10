@@ -21,10 +21,11 @@ Add these aliases to your shell for easy access:
 
 ```bash
 # Add to ~/.zshrc (or ~/.bashrc for bash)
-echo 'alias cleanup-dry="~/macos_dev_cleanup.sh --dry-run --verbose"' >> ~/.zshrc
-echo 'alias cleanup-safe="~/macos_dev_cleanup.sh --verbose"' >> ~/.zshrc
-echo 'alias cleanup-quick="~/macos_dev_cleanup.sh"' >> ~/.zshrc
-echo 'alias cleanup-help="~/macos_dev_cleanup.sh --help"' >> ~/.zshrc
+# Replace /path/to/ with the actual path to your script
+echo 'alias cleanup-dry="/path/to/macos_dev_cleanup.sh --dry-run --verbose"' >> ~/.zshrc
+echo 'alias cleanup-safe="/path/to/macos_dev_cleanup.sh --verbose"' >> ~/.zshrc
+echo 'alias cleanup-quick="/path/to/macos_dev_cleanup.sh"' >> ~/.zshrc
+echo 'alias cleanup-help="/path/to/macos_dev_cleanup.sh --help"' >> ~/.zshrc
 source ~/.zshrc
 
 # Now you can use:
